@@ -39,7 +39,7 @@ Where people are coming from (March 2019 - Aug 2020).
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 Blog homepage|164|82|38|15|90|14|48| |30|76
 homepage-revamp|30|25| |1|20| |13| | |15
-homepage-revamp-part-two|165|323|11|7|3|1|18| |5|14
+homepage-revamp-part-two|165|323|11|7|3|1|18|63|5|14
 usability-testing-training|157|65|26| | | | | | |10
 becoming-a-product-manager|370|110|57|6|2|5| | |3|6
 content-design-blog-authors|12|14|48|19| | | | | |1
