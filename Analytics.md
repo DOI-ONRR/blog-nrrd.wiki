@@ -1,7 +1,7 @@
-Note: Tracking wasn't turned on until 3/7/2019, so the first two posts are missing the initial views.
+Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views.
 
 # Pageviews
-How often each post has been viewed over time - March 2019 - December 2020.
+How often each post has been viewed over time - February 2019 - December 2020.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogPageviews.png)
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
@@ -35,7 +35,7 @@ QA|12/4/2020|170|31|0|201
 treetest|12/18/2020|371|12|0|383
 
 # Referrers
-Where people are coming from (March 2019 - Dec 2020).
+Where people are coming from (February 2019 - Dec 2020).
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
 **Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Gatsby**|**Y Combinator**|**GitHub**|**Other**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
