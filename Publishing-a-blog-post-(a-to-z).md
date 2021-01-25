@@ -158,8 +158,15 @@ Once your blog post is ready to go, you can commit the post to your branch and p
 
 Then you can open a pull request in GitHub and flag team members to review
 
-#### Step 11: relax and revel in your blog skills
-You've done it! Now you can relax, pet a dog, go for a walk, or start another blog post!
+#### Step 11: final review and revisions
+
+Once you can see your blog built you will be able to preview it in the final format through a preview link in your pull request. Now you can review to make sure that you properly formatted your markdown file.
+-	Ensure that all of the images show up and the links are directed to the right destination
+-	Run the site through a tool like Hemingway to check for that the blog is written to no higher than a 10th grade level. 
+-	Check again for proper grammar and punctuation. 
+-	Have your colleagues review as well and make all changes before asking the product manager to review. 
+
+Once your colleagues and product manager approve your pull request, the pull request will be merged into dev by the product manager. The blog will be posted with the next site release. Cheers!
 
 A few notes:
 
