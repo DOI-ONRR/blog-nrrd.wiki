@@ -21,14 +21,14 @@ This will help you with guidance on punctuation, capitalization, and vocabulary,
 #### Step 3: Write your blog.
 Write in plain language that someone unfamiliar with our sites and subject matter would be able to understand. Make sure that you have a title and descriptive alternative text for all of your images. We use the alternative text to make sure that the blog is accessible to all readers. 
 
-#### Step 4: Check your reading level. 
-Check the grade level of your blog using the [Hemingway App]( http://www.hemingwayapp.com/). We are trying to write below the 10th grade level. 
+#### Step 4: Check your readability. 
+Check the reading grade level of your blog using the [Hemingway App]( http://www.hemingwayapp.com/). We are trying to write below the 10th grade reading level. 
 
 #### Step 5: Write an excerpt. 
 Write an excerpt to introduce your blog. Keep your excerpt short but informative. It should be no longer than a paragraph. The excerpt is displayed with the blog title and date on the homepage.
 
 #### Step 6: Profile picture
-Ask a teammate to add you as a blog author and send them a profile picture cropped to a circle and sized to 104px by 104px. 
+Ask a teammate to add you as a blog author and send them a profile picture cropped to a circle and sized to 104px by 104px. Ask for help as needed.
 
 #### Step 7: Team review
  Ask teammates to review the post by posting the document in the Github issue or asking directly for feedback. Teammates may edit or comment in the document itself or send feedback directly to you. Once you have finalized the document, ask for help converting the document to [markdown](https://www.markdowntutorial.com/) and going through the publishing process. 
