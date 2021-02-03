@@ -38,8 +38,6 @@ treetest|12/18/2020|371|38|20|429
 Where people are coming from (February 2019 - Dec 2020).
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
 **Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Gatsby**|**Y Combinator**|**GitHub**|**Other**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Gatsby**|**Y Combinator**|**GitHub**|**Other**
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 Blog homepage|240|92|52|15|90|14|48| |30|76
 homepage-revamp|31|27| |1|20| |13| | |15
