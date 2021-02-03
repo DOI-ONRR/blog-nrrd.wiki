@@ -1,5 +1,8 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/NRRD_blog_mast.png" alt="Bison between two angle brackets"/>
+</p>
 
-This repo is for blog posts for the [Open data design at the U.S. Department of the Interior](https://blog-nrrd.doi.gov/) blog.
+<p align="center"><em>This wiki is home to our documentation for the <a href="https://blog-nrrd.doi.gov/">Open data design at the U.S. Department of the Interior</a> blog.</em></p>
 
 ## Resources for blog authors
 * [Blog writing for new authors](https://github.com/ONRR/blog-nrrd/wiki/Blog-writing-for-new-authors)
