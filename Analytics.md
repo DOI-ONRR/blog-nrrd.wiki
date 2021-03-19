@@ -36,7 +36,7 @@ treetest|12/18/2020|371|38|69|478
 trends-design-studio|2/17/2021|363|16|0|379
 
 # Referrers
-Where people are coming from (February 2019 - Dec 2020).
+Where people are coming from (February 2019 - February 2021).
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
 **Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Gatsby**|**Y Combinator**|**GitHub**|**Other**
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
