@@ -1,0 +1,33 @@
+# DAP templates
+If you have a DAP account, you can use these links to import our blog reports. Select DOI Agency Profile when prompted for a profile during the import process.
+
+Report: https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q
+<br>User segment: https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g
+
+# Instructions for updating the analytics page
+
+## Pageviews
+Data is in the Blog Usage tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g).
+
+Chart is updated in the Pageviews and Formatted Pageviews worksheets in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal/NRRD%20Metrics/Analytics/Blog_Analytics.xlsx?d=wcf946f0eb22b4ba697b99f8f39e981b0&csf=1&web=1&e=pBFOJm).
+
+Add a new column for page views for the month to the Pageviews tab.  If there are any new blog posts, they need to be added as a row and you need to figure out what the first week and 2-4th week numbers are based on the post date of the post.  Then make sure the chart is updated.
+
+Take a screenshot of the chart and save the file as BlogPageviews.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
+
+Then copy and past the numbers into the Formatted Pageviews tab and copy that into a [markdown table maker](https://jakebathman.github.io/Markdown-Table-Generator/) and then copy the code from that over the old markdown table.
+
+## Referrers
+Data is in the Referrers tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g). Add Landing Page as a secondary dimension.
+
+Chart is updated in the Referrers, Referrers Pivot and Referrers Chart worksheets in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal/NRRD%20Metrics/Analytics/Blog_Analytics.xlsx?d=wcf946f0eb22b4ba697b99f8f39e981b0&csf=1&web=1&e=pBFOJm).
+
+Add a new column for referrals for the month to the Referrers tab.  
+
+Refresh the pivot table in the Referrers Pivot tab to include the latest data.
+
+Copy and paste content into the Referrers Chart sheet to get it in the right format and update the chart.
+
+Take a screenshot of the chart and save the file as BlogReferrers.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
+
+Then copy and past the numbers into the Referrers Chart tab and copy that into a [markdown table maker](https://jakebathman.github.io/Markdown-Table-Generator/) and then copy the code from that over the old markdown table.
