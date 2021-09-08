@@ -6,37 +6,40 @@ How often each post has been viewed over time - February 2019 - July 2021.
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogPageviews.png)
 
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
------|-----|-----|-----|-----|-----
-homepage-revamp|12/6/2018|N/A|N/A|338|338
-homepage-revamp-part-two|12/20/2018|N/A|N/A|952|952
-usability-testing-training|2/7/2019|189|17|246|452
-becoming-a-product-manager|3/14/2019|260|96|533|889
-content-design-blog-authors|3/27/2019|70|34|48|152
-county-choropleth-prototype|4/18/2019|102|11|80|193
-journey-mapping|5/3/2019|228|83|903|1214
-making-tough-content-choices|5/16/2019|182|42|122|346
-open-data-useful|6/27/2019|89|39|116|244
-intern-blog-post|7/25/2019|92|15|34|141
-beyond-open-data|8/19/2019|113|7|84|204
-building-technical-with-team-members|9/26/2019|64|16|31|111
-our-duty-design-for-accessibility|10/23/2019|115|27|42|184
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+homepage-revamp|12/6/2018|N/A|N/A|339|339
+homepage-revamp-part-two|12/20/2018|N/A|N/A|960|960
+usability-testing-training|2/7/2019|189|17|250|456
+becoming-a-product-manager|3/14/2019|260|96|545|901
+content-design-blog-authors|3/27/2019|70|34|53|157
+county-choropleth-prototype|4/18/2019|102|11|81|194
+journey-mapping|5/3/2019|228|83|991|1302
+making-tough-content-choices|5/16/2019|182|42|126|350
+open-data-useful|6/27/2019|89|39|118|246
+intern-blog-post|7/25/2019|92|15|40|147
+beyond-open-data|8/19/2019|113|7|88|208
+building-technical-with-team-members|9/26/2019|64|16|34|114
+our-duty-design-for-accessibility|10/23/2019|115|27|49|191
 product-champion|11/15/2019|79|15|113|207
-moving-to-database|12/3/2019|84|18|672|774
-tool-agnostic|2/7/2020|128|16|916|1060
-remote-design-studio|3/20/2020|163|38|222|423
-training-update|4/16/2020|84|32|69|185
-adding-a-product|4/30/2020|54|14|100|168
-intern-experience|5/14/2020|98|30|110|238
-shaping|6/17/2020|130|14|115|259
-intern-onrr-dot-gov|7/17/2020|128|21|235|384
-card-sort|8/26/2020|434|132|526|1092
-implementing-mdx|9/16/2020|270|41|200|511
-intern-onboarding|10/28/2020|238|87|200|525
-QA|12/4/2020|170|31|59|260
-treetest|12/18/2020|371|38|190|599
-trends-design-studio|2/17/2021|363|50|84|497
-6-lessons|3/19/2021|580|183|185|948
-stakeholders|5/19/2021|26|261|32|319
+moving-to-database|12/3/2019|84|18|688|790
+tool-agnostic|2/7/2020|128|16|978|1122
+remote-design-studio|3/20/2020|163|38|252|453
+training-update|4/16/2020|84|32|71|187
+adding-a-product|4/30/2020|54|14|106|174
+intern-experience|5/14/2020|98|30|136|264
+shaping|6/17/2020|130|14|118|262
+intern-onrr-dot-gov|7/17/2020|128|21|255|404
+card-sort|8/26/2020|434|132|560|1126
+implementing-mdx|9/16/2020|270|41|220|531
+intern-onboarding|10/28/2020|238|87|207|532
+QA|12/4/2020|170|31|61|262
+treetest|12/18/2020|371|38|201|610
+trends-design-studio|2/17/2021|363|50|100|513
+6-lessons|3/19/2021|580|183|216|979
+stakeholders|5/19/2021|26|261|59|346
+homepage-graphic|8/12/2021|242|108|0|350
+contacts|8/12/2021|231|44|0|275
+accessibility|9/3/2021|810| |0|810
 
 # Referrers
 Where people are coming from (February 2019 - July 2021).
