@@ -4,6 +4,7 @@ Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missi
 How often each post has been viewed over time - February 2019 - July 2021.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogPageviews.png)
+
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
 -----|-----|-----|-----|-----|-----
 homepage-revamp|12/6/2018|N/A|N/A|338|338
@@ -40,6 +41,7 @@ stakeholders|5/19/2021|26|261|32|319
 # Referrers
 Where people are coming from (February 2019 - July 2021).
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
+
 **Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**Y Combinator**|**GitHub**|**Other**
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
 Blog homepage|647|114|58|16|90|14|36|48| |31|54
