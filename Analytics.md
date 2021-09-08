@@ -1,7 +1,7 @@
 Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views.
 
 # Pageviews
-How often each post has been viewed over time - February 2019 - July 2021.
+How often each post has been viewed over time - February 2019 - September 7, 2021.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogPageviews.png)
 
