@@ -42,8 +42,8 @@ contacts|8/12/2021|231|46|56|333
 accessibility|9/3/2021|1048|360|374|1782
 cross-training|10/4/2021|221|48|55|324
 agile-methodology|10/22/2021|251|142|47|440
-transition-to-management|11/18/2021|147|75|0|0
-breaking-down-silos-by-cross-training |12/2/2021|292|42|0|0
+transition-to-management|11/18/2021|147|75|0|223
+breaking-down-silos-by-cross-training |12/2/2021|292|42|0|334
 
 # Referrers
 Where people are coming from (February 2019 - October 2021).
