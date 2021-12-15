@@ -40,8 +40,8 @@ stakeholders|5/19/2021|26|261|101|388
 homepage-graphic|8/12/2021|242|109|23|374
 contacts|8/12/2021|231|46|56|333
 accessibility|9/3/2021|1048|360|278|1686
-cross-training|10/4/2021|221|48|0|269
-agile-methodology|10/22/2021|251|9|0|260
+cross-training|10/4/2021|221|48|55|324
+agile-methodology|10/22/2021|251|142|47|440
 
 # Referrers
 Where people are coming from (February 2019 - October 2021).
