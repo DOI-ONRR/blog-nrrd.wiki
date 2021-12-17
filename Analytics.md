@@ -50,39 +50,40 @@ Where people are coming from (February 2019 - October 2021).
 
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**Y Combinator**|**GitHub**|**Other**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-1/1/2018|Blog homepage|811|132|59|17|90|14|37|48| |40|67
-12/6/2018|homepage-revamp|35|32| |1|20| |2|13| |4|13
-12/20/2018|homepage-revamp-part-two|171|373|11|7|3|1|6|18|63|5|8
-2/7/2019|usability-testing-training|162|80|26| | | |4| | | |3
-3/14/2019|becoming-a-product-manager|378|129|58|6|2|5|3| | |4|1
-3/27/2019|content-design-blog-authors|13|20|48|19| | | | | | | 
-4/18/2019|county-choropleth-prototype|82|20|4|3|1| |3| | |2| 
-5/3/2019|journey-mapping|279|279|36|3| |69|7| | |3|1
-5/16/2019|making-tough-content-choices|183|18|20| |2|20|1| | | | 
-6/27/2019|open-data-useful|113|11|11|32| |4|1| | | |1
-7/25/2019|intern-blog-post|84|11|2|1| | |1| | |4| 
-8/19/2019|beyond-open-data|92|18| |29| | |2| | | | 
-9/26/2019|building-technical-with-team-members|60|2|5|1| | | | | | | 
-10/23/2019|our-duty-design-for-accessibility|105|18|9|1|2| | | | |2| 
-11/15/2019|product-champion|83|38|4|2|1| | | | | |1
-12/3/2019|moving-to-database|189|183|60|4| | | | | |2|8
-2/7/2020|tool-agnostic|129|523|3|3|2| |2| | |1|3
-3/20/2020|remote-design-studio|170|36|26|1| | |2| | |13|1
-4/16/2020|training-update|99|8|6|1| | |2| | | | 
-4/30/2020|adding-a-product|46|14|3| |3| |1| | | | 
-5/14/2020|intern-experience|87|47|36| | | |1| | | | 
-6/17/2020|shaping|101|26|12|1|1| |1| | | | 
-7/17/2020|intern-onrr-dot-gov|86|47|29|9| | |3| | | |6
-8/26/2020|card-sort|324|104|28|3| | |3| | |3| 
-9/16/2020|implementing-mdx|124|125|5|1|2| |1| | | | 
-10/28/2020|intern-onboarding|113|34|29|1| | |1| | |1|1
-12/4/2020|qa|74|10|1|3|2| |1| | | |1
-12/18/2020|treetest|170|27|6|7|1| |4| | | | 
-2/17/2021|trends-design-studio|165|15|13|1| | |5| | |1| 
-3/19/2021|6-lessons|301|21|44|6|2| |10| | | |1
-5/19/2021|stakeholders|99|10|10|4| | |1| | | |3
-8/12/2021|contacts|91|6|11|4| | | | | | | 
-8/12/2021|homepage-graphic|102|10|15|3| | | | | |4| 
-9/3/2021|accessibility|446|36|32|62| | |4| | |4|64
-10/4/2021|cross-training|93|7|5| |1| |2| | | |1
-10/22/2021|agile-methodology|79|14|4| | | | | | | |15
+1/1/2018|Blog homepage|1085|139|59|17|90|14|37|48| |41|77
+12/6/2018|homepage-revamp|174|373|11|7|3|1|6|18|63|5|8
+12/20/2018|homepage-revamp-part-two|124|142|5|1|2| |1| | | | 
+2/7/2019|usability-testing-training|162|80|26|1|3| | | | |4| 
+3/14/2019|becoming-a-product-manager|378|131|58|6|2|5|3| | |4|2
+3/27/2019|content-design-blog-authors|83|21|4|3|1| |3| | |2| 
+4/18/2019|county-choropleth-prototype|95|10|5| |1| |2| | | |4
+5/3/2019|journey-mapping|183|18|20| |2|20|1| | | |4
+5/16/2019|making-tough-content-choices|189|183|60|4| | | | | |2|8
+6/27/2019|open-data-useful|105|18|9|1|2| | | | |3| 
+7/25/2019|intern-blog-post|87|49|36| | | |1| | | | 
+8/19/2019|beyond-open-data|92|19| |29| | |2| | |2| 
+9/26/2019|building-technical-with-team-members|336|124|28|3| | |3| | |3|1
+10/23/2019|our-duty-design-for-accessibility|83|39|4|2|1| | | | | |1
+11/15/2019|product-champion|74|10|1|3|2| |1| | | |2
+12/3/2019|moving-to-database|119|12|11|32| |4|1| | | |1
+2/7/2020|tool-agnostic|100|8|6|1| | |2| | | | 
+3/20/2020|remote-design-studio|101|26|12|1|1| |1| | | |1
+4/16/2020|training-update|142|9|4| | | | | | | |2
+4/30/2020|adding-a-product|47|14|3| |3| |1| | | | 
+5/14/2020|intern-experience|113|35|29|1| | |1| | |1|1
+6/17/2020|shaping|99|10|10|4| | |1| | | |3
+7/17/2020|intern-onrr-dot-gov|282|300|36|3| |69|7| | |3|2
+8/26/2020|card-sort|92|6|11|4| | | | | | | 
+9/16/2020|implementing-mdx|84|11|2|1| | |1| | |4| 
+10/28/2020|intern-onboarding|86|47|29|9| | |3| | |1|6
+12/4/2020|qa|171|39|26|1| | |2| | |13|2
+12/18/2020|treetest|165|16|13|1| | |5| | |1| 
+2/17/2021|trends-design-studio|162|81|26| | | |4| | | |3
+3/19/2021|6-lessons|302|21|44|6|2| |10| | | |1
+5/19/2021|stakeholders|134|551|3|3|2| |2| | |1|3
+8/12/2021|contacts|13|21|48|19| | | | | | | 
+8/12/2021|homepage-graphic|35|33| |1|20| |2|13| |4|13
+9/3/2021|accessibility|458|40|33|64| | |4| | |4|67
+10/4/2021|cross-training|105|10|15|3| | | | | |4| 
+10/22/2021|agile-methodology|110|19|12| | | | | | | |21
+11/18/2021|transition-to-management|172|34|6|7|1| |4| | | |2
