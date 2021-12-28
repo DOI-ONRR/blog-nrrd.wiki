@@ -1,7 +1,7 @@
 Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views.
 
 # Pageviews
-How often each post has been viewed over time - February 2019 - October 2021.
+How often each post has been viewed over time - February 2019 - November 2021.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogPageviews.png)
 
@@ -45,7 +45,7 @@ agile-methodology|10/22/2021|251|142|47|440
 transition-to-management|11/18/2021|147|75|0|222
 
 # Referrers
-Where people are coming from (February 2019 - October 2021).
+Where people are coming from (February 2019 - November 2021).
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
 
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**Y Combinator**|**GitHub**|**Other**
