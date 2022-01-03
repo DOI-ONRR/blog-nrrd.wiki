@@ -22,11 +22,15 @@ Data is in the Referrers tab in the [blog report](https://analytics.google.com/a
 
 Chart is updated in the Referrers, Referrers Pivot and Referrers Chart worksheets in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal/NRRD%20Metrics/Analytics/Blog_Analytics.xlsx?d=wcf946f0eb22b4ba697b99f8f39e981b0&csf=1&web=1&e=pBFOJm).
 
+Download the referrers report for the month.
+
+Clean the data by removing any rows that don't have our blog posts or the blog homepage as the landing page.  Also remove any referrers that are from ONRR websites.
+
 Add a new column for referrals for the month to the Referrers tab.  
 
-Refresh the pivot table in the Referrers Pivot tab to include the latest data.
+Refresh the pivot table in the Referrers Pivot tab to include the latest data.  You will have to make sure all the rows that are now in the Referrers tab are being pulled into the pivot table.
 
-Copy and paste content into the Referrers Chart sheet to get it in the right format and update the chart.
+Copy and paste content into the Referrers Chart sheet to get it in the right format and update the chart. This involves making sure the data is in the order in this sheet.
 
 Take a screenshot of the chart and save the file as BlogReferrers.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
 
