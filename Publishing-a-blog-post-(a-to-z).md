@@ -73,6 +73,7 @@ Checklist for editors:
 - [ ] Put the post into [Hemingway](https://hemingwayapp.com/) to check reading level.  If it's above grade 10, make a note and suggest simplifications.
 - [ ] Are paragraphs too long, or sentences overly complex?  If so, offer simplifications to reduce the text's cognitive load.
 - [ ] Offer suggestions to swap out common modifiers (great, very, really, etc.).
+- [ ] Confirm the post follows the [NRRD Content Style Guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide).
 - [ ] Confirm that images all make sense in context and add value to the text.
 - [ ] Confirm the source file is available for any images to prevent a loss in resolution.
 - [ ] Confirm header levels are used correctly.
@@ -113,7 +114,7 @@ After the blog post has been converted to markdown, confirm the following:
 - [ ] Alt text is clear and concise
 - [ ] The post contains no typos, grammatical or spelling errors
 - [ ] All links are operational
-- [ ] Headings are used in accordance with the [NRRD Content Style Guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide)
+- [ ] Headings and text style are used in accordance with the [NRRD Content Style Guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide)
 
 #### Step 9: add front matter 
 
