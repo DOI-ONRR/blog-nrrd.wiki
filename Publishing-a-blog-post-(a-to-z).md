@@ -69,7 +69,7 @@ The review process is a collaborative effort between the author and the team. Th
 The duration of the review-and-iterate process will depend on the post subject matter, the length and complexity of the content, and the availability of team members. Ideally, the process is complete within a given a two-week sprint. Regardless of duration, the process should result in a final version approved for publication.
 
 Checklist for editors:
-[ ] Check for typos, spelling, and grammar.  Track changes in the shared doc and allow the author to accept your suggested changes.
+([ ]) Check for typos, spelling, and grammar.  Track changes in the shared doc and allow the author to accept your suggested changes.
 [ ] Put the post into [Hemingway](https://hemingwayapp.com/) to check reading level.  If it's above grade 10, make a note and suggest simplifications.
 [ ] Are paragraphs too long, or sentences overly complex?  If so, offer simplifications to reduce the text's cognitive load.
 [ ] Offer suggestions to swap out common modifiers (great, very, really, etc.).
