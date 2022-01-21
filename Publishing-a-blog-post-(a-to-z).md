@@ -68,6 +68,20 @@ The review process is a collaborative effort between the author and the team. Th
 
 The duration of the review-and-iterate process will depend on the post subject matter, the length and complexity of the content, and the availability of team members. Ideally, the process is complete within a given a two-week sprint. Regardless of duration, the process should result in a final version approved for publication.
 
+Checklist for editors:
+[] Check for typos, spelling, and grammar.  Track changes in the shared doc and allow the author to accept your suggested changes.
+[] Put the post into [Hemingway](https://hemingwayapp.com/) to check reading level.  If it's above grade 10, make a note and suggest simplifications.
+[] Are paragraphs too long, or sentences overly complex?  If so, offer simplifications to reduce the text's cognitive load.
+[] Offer suggestions to swap out common modifiers (great, very, really, etc.).
+[] Confirm that images all make sense in context and add value to the text.
+[] Confirm the source file is available for any images to prevent a loss in resolution.
+[] Confirm header levels are used correctly.
+[] Check if there are other blog posts would add value to readers of this post and offer links to those posts.
+[] Are products referenced that ONRR should not endorse?  If so, offer removal and explain your reasoning to the author.
+[] Check that all content that should be attributed to a person or group is, and offer attribution if needed.
+[] Finally, comment on the GitHub issue to let the author know you made edits and notes in the shared document.
+ 
+
 #### Step 7: convert to markdown and publish 
 
 To start, you should create a new git branch on your local machine. Branch off `dev` and name the branch something descriptive, such as `blog-homepage-redesign`.
@@ -92,7 +106,16 @@ If the post is formatted as text, you have a few options:
 
 If you're not comfortable writing in or converting the formatting to markdown, the editorial team will help you prepare the post for publication.
 
-#### Step 8: add front matter 
+#### Step 8: edit in markdown
+
+After the blog post has been converted to markdown, confirm the following:
+[] Pictures are clear and not blurry
+[] Alt text is clear and concise
+[] The post contains no typos, grammatical or spelling errors
+[] All links are operational
+[] Headings are used in accordance with the [NRRD Content Style Guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide)
+
+#### Step 9: add front matter 
 
 In our publishing environment, blog posts must be in [markdown](https://en.wikipedia.org/wiki/Markdown) format with appropriate front matter. Front matter refers to metadata at the top of the blog post that defines custom variables. For example, our blog template front matter defines the blog title, author(s), an excerpt, the date of publication, and tags. Front matter is set apart from the rest of the post with three dashes:
 
@@ -135,7 +158,7 @@ Keep your excerpt short but informative. It should be no longer than a paragraph
 
 ***
 
-#### Step 9: publish, part 1
+#### Step 10: publish, part 1
 Since we're managing the blog in the NRRD repository, we will release new posts when we release NRRD site versions (usually every two weeks).
 
 If you want to preview your blog post on your computer, you will need to install [GatsbyJS](https://www.gatsbyjs.org/docs/) (if you haven't already). You will also need to install [node.js](https://nodejs.org/en/), which should include [npm](https://www.npmjs.com/).
@@ -149,7 +172,7 @@ To preview your post, make sure you're in the Blog repository on your computer a
 
 You should see the site, with your shiny new blog post listed! Proof read your post and make sure the images are loading in properly.
 
-#### Step 10: publish, part 2
+#### Step 11: publish, part 2
 Once your blog post is ready to go, you can commit the post to your branch and push the branch to the remote repository:
 
 - `git add blog-branch-name` (Stages the post to prepare the commit)
@@ -158,7 +181,7 @@ Once your blog post is ready to go, you can commit the post to your branch and p
 
 Then you can open a pull request in GitHub and flag team members to review
 
-#### Step 11: final review and revisions
+#### Step 12: final review and revisions
 
 Once you can see your blog built you will be able to preview it in the final format through a preview link in your pull request. Now you can review to make sure that you properly formatted your markdown file.
 -	Ensure that all of the images show up and the links are directed to the right destination
