@@ -1,50 +1,51 @@
 Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views.
 
 # Pageviews
-How often each post has been viewed over time - February 2019 - January 2022.
+How often each post has been viewed over time - February 2019 - February 2022.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogPageviews.png)
 
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
------|-----|-----|-----|-----|-----
-homepage-revamp|12/6/2018|N/A|N/A|401|401
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+homepage-revamp|12/6/2018|N/A|N/A|402|402
 homepage-revamp-part-two|12/20/2018|N/A|N/A|1013|1013
 usability-testing-training|2/7/2019|189|17|297|503
-becoming-a-product-manager|3/14/2019|260|96|605|961
-content-design-blog-authors|3/27/2019|70|34|68|172
-county-choropleth-prototype|4/18/2019|102|11|105|218
-journey-mapping|5/3/2019|228|83|1440|1751
-making-tough-content-choices|5/16/2019|182|42|153|377
+becoming-a-product-manager|3/14/2019|260|96|607|963
+content-design-blog-authors|3/27/2019|70|34|69|173
+county-choropleth-prototype|4/18/2019|102|11|115|228
+journey-mapping|5/3/2019|228|83|1504|1815
+making-tough-content-choices|5/16/2019|182|42|158|382
 open-data-useful|6/27/2019|89|39|160|288
 intern-blog-post|7/25/2019|92|15|52|159
 beyond-open-data|8/19/2019|113|7|112|232
 building-technical-with-team-members|9/26/2019|64|16|64|144
-our-duty-design-for-accessibility|10/23/2019|115|27|74|216
+our-duty-design-for-accessibility|10/23/2019|115|27|77|219
 product-champion|11/15/2019|79|15|142|236
-moving-to-database|12/3/2019|84|18|724|826
-tool-agnostic|2/7/2020|128|16|1217|1361
+moving-to-database|12/3/2019|84|18|726|828
+tool-agnostic|2/7/2020|128|16|1253|1397
 remote-design-studio|3/20/2020|163|38|360|561
 training-update|4/16/2020|84|32|104|220
-adding-a-product|4/30/2020|54|14|173|241
-intern-experience|5/14/2020|98|30|246|374
-shaping|6/17/2020|130|14|173|317
-intern-onrr-dot-gov|7/17/2020|128|21|319|468
-card-sort|8/26/2020|434|132|743|1309
-implementing-mdx|9/16/2020|270|41|444|755
-intern-onboarding|10/28/2020|238|87|276|601
+adding-a-product|4/30/2020|54|14|197|265
+intern-experience|5/14/2020|98|30|249|377
+shaping|6/17/2020|130|14|186|330
+intern-onrr-dot-gov|7/17/2020|128|21|321|470
+card-sort|8/26/2020|434|132|751|1317
+implementing-mdx|9/16/2020|270|41|484|795
+intern-onboarding|10/28/2020|238|87|278|603
 QA|12/4/2020|170|31|116|317
-treetest|12/18/2020|371|38|297|706
-trends-design-studio|2/17/2021|363|50|139|552
+treetest|12/18/2020|371|38|303|712
+trends-design-studio|2/17/2021|363|50|145|558
 6-lessons|3/19/2021|580|183|286|1049
 stakeholders|5/19/2021|26|261|131|418
-homepage-graphic|8/12/2021|242|109|46|397
-contacts|8/12/2021|231|46|119|396
-accessibility|9/3/2021|1048|360|651|2059
-cross-training|10/4/2021|221|48|92|361
-agile-methodology|10/22/2021|251|150|76|477
-transition-to-management|11/18/2021|147|76|252|475
-breaking-down-silos-by-cross-trainings|12/2/2021|292|100|82|474
-508-study|1/20/2022|635|60|0|695
+homepage-graphic|8/12/2021|242|109|61|412
+contacts|8/12/2021|231|46|164|441
+accessibility|9/3/2021|1048|360|741|2149
+cross-training|10/4/2021|221|48|99|368
+agile-methodology|10/22/2021|251|150|163|564
+transition-to-management|11/18/2021|147|76|257|480
+breaking-down-silos-by-cross-trainings|12/2/2021|292|100|129|521
+508-study|1/20/2022|635|99|15|749
+implementing-agile-tools|2/10/2022|258|26|0|284
 
 # Referrers
 Where people are coming from (February 2019 - January 2022).
