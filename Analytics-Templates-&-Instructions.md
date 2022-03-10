@@ -9,7 +9,7 @@ Report: https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihymp
 ## Pageviews
 Data is in the Blog Usage tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g).
 
-Chart is updated in the Pageviews and Formatted Pageviews worksheets in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal/NRRD%20Metrics/Analytics/Blog_Analytics.xlsx?d=wcf946f0eb22b4ba697b99f8f39e981b0&csf=1&web=1&e=pBFOJm).
+Chart is updated in the Pageviews and Formatted Pageviews worksheets in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/Blog/Blog%20Analytics/Blog_Analytics.xlsx?d=w480d1a94ead747bf984164d5d1c1a981&csf=1&web=1&e=BGxfom).
 
 Add a new column for page views for the month to the Pageviews tab.  If there are any new blog posts, they need to be added as a row and you need to figure out what the first week and 2-4th week numbers are based on the post date of the post.  Then make sure the chart is updated.
 
@@ -20,7 +20,7 @@ Then copy and past the numbers into the Formatted Pageviews tab.  You will need 
 ## Referrers
 Data is in the Referrers tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g). Add Landing Page as a secondary dimension.
 
-Chart is updated in the Referrers, Referrers Pivot and Referrers Chart worksheets in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal/NRRD%20Metrics/Analytics/Blog_Analytics.xlsx?d=wcf946f0eb22b4ba697b99f8f39e981b0&csf=1&web=1&e=pBFOJm).
+Chart is updated in the Referrers, Referrers Pivot and Referrers Chart worksheets in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/Blog/Blog%20Analytics/Blog_Analytics.xlsx?d=w480d1a94ead747bf984164d5d1c1a981&csf=1&web=1&e=BGxfom).
 
 Download the referrers report for the month.
 
