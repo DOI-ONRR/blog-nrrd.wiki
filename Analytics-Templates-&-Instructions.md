@@ -26,7 +26,7 @@ Download the referrers report for the month.
 
 Clean the data by removing any rows that don't have our blog posts or the blog homepage as the landing page.  Also remove any referrers that are from ONRR websites.
 
-Add a new column for referrals for the month to the Referrers tab.  
+Add a new column for referrals for the month to the Referrers tab.  Sort by the referrer and move the new month numbers to the old row for referrers that were already in the spreadsheet. Add the Referrer Type to any new referrers.
 
 Refresh the pivot table in the Referrers Pivot tab to include the latest data.  You will have to make sure all the rows that are now in the Referrers tab are being pulled into the pivot table.
 
