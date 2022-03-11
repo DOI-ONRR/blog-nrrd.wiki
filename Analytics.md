@@ -52,43 +52,44 @@ Where people are coming from (February 2019 - January 2022).
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
 
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----
-1/1/2018|Blog homepage|1643|150|59|17|90|14|38|41|48|82
-12/6/2018|homepage-revamp|36|36| |1|20| |2|4|13|13
-12/20/2018|homepage-revamp-part-two|174|374|11|7|3|1|6|5|18|71
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+1/1/2018|Blog homepage|1903|157|59|17|90|14|38|48|41|85
+12/6/2018|homepage-revamp|36|36| |1|20| |2|13|4|13
+12/20/2018|homepage-revamp-part-two|174|374|11|7|3|1|6|18|5|71
 2/7/2019|usability-testing-training|163|87|26| | | |4| | |3
-3/14/2019|becoming-a-product-manager|378|133|58|6|2|5|3|4| |2
+3/14/2019|becoming-a-product-manager|378|133|58|6|2|5|3| |4|2
 3/27/2019|content-design-blog-authors|13|21|48|19| | | | | | 
-4/18/2019|county-choropleth-prototype|83|21|4|3|1| |3|2| | 
-5/3/2019|journey-mapping|287|332|36|3| |69|7|3| |4
-5/16/2019|making-tough-content-choices|184|18|20| |2|20|1| | |4
-6/27/2019|open-data-useful|123|13|11|32| |4|1|1| |1
-7/25/2019|intern-blog-post|84|11|2|1| | |1|4| | 
-8/19/2019|beyond-open-data|92|20| |29| | |2|2| | 
-9/26/2019|building-technical-with-team-members|60|3|5|1| | | |3| | 
-10/23/2019|our-duty-design-for-accessibility|105|18|9|1|2| | |4| | 
+4/18/2019|county-choropleth-prototype|84|23|4|3|1| |3| |2| 
+5/3/2019|journey-mapping|289|350|36|3| |69|7| |3|4
+5/16/2019|making-tough-content-choices|185|18|20| |2|20|1| | |4
+6/27/2019|open-data-useful|123|13|11|32| |4|1| |1|1
+7/25/2019|intern-blog-post|84|11|2|1| | |1| |4| 
+8/19/2019|beyond-open-data|92|20| |29| | |2| |2| 
+9/26/2019|building-technical-with-team-members|60|3|5|1| | | | |3| 
+10/23/2019|our-duty-design-for-accessibility|105|18|9|1|2| | | |4| 
 11/15/2019|product-champion|83|40|4|2|1| | | | |1
-12/3/2019|moving-to-database|190|186|60|4| | | |2| |8
-2/7/2020|tool-agnostic|136|583|3|3|2| |2|1| |3
-3/20/2020|remote-design-studio|173|44|26|1| | |2|13| |2
+12/3/2019|moving-to-database|190|186|60|4| | | | |2|9
+2/7/2020|tool-agnostic|136|600|3|3|2| |2| |1|3
+3/20/2020|remote-design-studio|173|44|26|1| | |2| |13|2
 4/16/2020|training-update|100|9|6|1| | |2| | | 
-4/30/2020|adding-a-product|47|16|3| |3| |1| | | 
-5/14/2020|intern-experience|88|49|36| | | |1| | | 
-6/17/2020|shaping|101|27|12|1|1| |1| | |2
-7/17/2020|intern-onrr-dot-gov|86|51|29|9| | |3|1| |6
-8/26/2020|card-sort|340|126|28|3| | |3|3| |1
-9/16/2020|implementing-mdx|124|187|5|1|2| |1| | | 
-10/28/2020|intern-onboarding|114|38|33|1| | |1|1| |1
+4/30/2020|adding-a-product|49|16|3| |3| |1| | | 
+5/14/2020|intern-experience|88|50|36| | | |1| | | 
+6/17/2020|shaping|101|27|13|1|1| |1| | |2
+7/17/2020|intern-onrr-dot-gov|86|51|29|9| | |3| |1|6
+8/26/2020|card-sort|342|126|28|3| | |3| |3|1
+9/16/2020|implementing-mdx|124|206|5|1|2| |1| | | 
+10/28/2020|intern-onboarding|114|39|33|1| | |1| |1|1
 12/4/2020|qa|79|13|1|3|2| |1| | |2
-12/18/2020|treetest|172|40|6|7|1| |4| | |2
-2/17/2021|trends-design-studio|165|16|13|1| | |5|1| | 
+12/18/2020|treetest|172|43|6|7|1| |4| | |2
+2/17/2021|trends-design-studio|165|18|13|1| | |5| |1| 
 3/19/2021|6-lessons|303|28|44|6|2| |10| | |1
 5/19/2021|stakeholders|100|12|10|4| | |1| | |3
-8/12/2021|contacts|93|6|11|4| | | | | | 
-8/12/2021|homepage-graphic|107|11|15|3| |8|1|4| |5
-9/3/2021|accessibility|504|47|34|65| | |5|4| |68
-10/4/2021|cross-training|97|19|5| |1| |2| | |4
-10/22/2021|agile-methodology|114|19|11|1| | | | | |21
-11/18/2021|transition-to-management|160|11|10|1| | | | | |3
-12/2/2021|breaking-down-silos-by-cross-training|160|19|8|4| | | | | |1
-1/20/2022|508-study|219|27|2|3| | |2|2| |20
+8/12/2021|contacts|93|6|11|4| |6| | | | 
+8/12/2021|homepage-graphic|107|11|15|3| |21|1| |4|13
+9/3/2021|accessibility|535|54|34|66| | |5| |4|68
+10/4/2021|cross-training|97|22|5| |1| |2| | |4
+10/22/2021|agile-methodology|120|20|11|1| | | | | |40
+11/18/2021|transition-to-management|160|12|10|1| | | | | |3
+12/2/2021|breaking-down-silos-by-cross-training|171|23|9|4| | | | | |1
+1/20/2022|508-study|232|28|2|3| | |2| |2|23
+2/10/2022|implementing-agile-tools|107|4|14| | | |1| | |3
