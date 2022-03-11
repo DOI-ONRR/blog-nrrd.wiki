@@ -48,7 +48,7 @@ breaking-down-silos-by-cross-trainings|12/2/2021|292|100|129|521
 implementing-agile-tools|2/10/2022|258|26|0|284
 
 # Referrers
-Where people are coming from (February 2019 - January 2022).
+Where people are coming from (February 2019 - February 2022).
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
 
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
