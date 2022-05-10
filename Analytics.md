@@ -37,16 +37,17 @@ treetest|12/18/2020|371|38|329|738
 trends-design-studio|2/17/2021|363|50|151|564
 6-lessons|3/19/2021|580|183|300|1063
 stakeholders|5/19/2021|26|261|150|437
-homepage-graphic|8/12/2021|242|109|192|543
-contacts|8/12/2021|231|46|252|529
+contacts|8/12/2021|231|46|192|469
+homepage-graphic|8/12/2021|242|109|252|603
 accessibility|9/3/2021|1048|360|870|2278
 cross-training|10/4/2021|221|48|112|381
 agile-methodology|10/22/2021|251|150|210|611
 transition-to-management|11/18/2021|147|76|274|497
-breaking-down-silos-by-cross-trainings|12/2/2021|292|100|192|584
+breaking-down-silos-by-cross-training|12/2/2021|292|100|192|584
 508-study|1/20/2022|635|99|151|885
-implementing-agile-tools|2/10/2022|655|258|79|992
-beyond-auto|3/29/2022|239|39|57|335
+implementing-agile-tools|2/10/2022|258|46|79|383
+beyond-auto|3/29/2022|655|258|57|970
+troubleshooting|4/20/2022|239|39|0|278
 
 # Referrers
 Where people are coming from (February 2019 - April 2022).
@@ -95,4 +96,4 @@ Where people are coming from (February 2019 - April 2022).
 1/20/2022|508-study|237|31|2|3| | |5| |2|38
 2/10/2022|implementing-agile-tools|121|10|15| | | |1| | |8
 3/29/2022|beyond-auto|282|21|14|2| |1|92| | |15
-3/29/2022|troubleshooting|69|17|3|1| |14|5| |5|4
+4/20/2022|troubleshooting|69|17|3|1| |14|5| |5|4
