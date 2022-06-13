@@ -3,7 +3,7 @@ Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missi
 # Pageviews
 How often each post has been viewed over time - February 2019 - April 2022.
 
-![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogPageviews.png)
+![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogPageviews.png)
 
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
@@ -51,7 +51,7 @@ troubleshooting|4/20/2022|239|39|0|278
 
 # Referrers
 Where people are coming from (February 2019 - April 2022).
-![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/BlogReferrers.png)
+![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.png)
 
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
