@@ -1,53 +1,56 @@
 Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views.
 
 # Pageviews
-How often each post has been viewed over time - February 2019 - May 2022.
+How often each post has been viewed over time from February 2019 - July 2022.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogPageviews.png)
 
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-homepage-revamp|12/6/2018|N/A|N/A|419|419
-homepage-revamp-part-two|12/20/2018|N/A|N/A|1020|1020
-usability-testing-training|2/7/2019|189|17|327|533
-becoming-a-product-manager|3/14/2019|260|96|639|995
-content-design-blog-authors|3/27/2019|70|34|79|183
-county-choropleth-prototype|4/18/2019|102|11|149|262
-journey-mapping|5/3/2019|228|83|1831|2142
-making-tough-content-choices|5/16/2019|182|42|185|409
-open-data-useful|6/27/2019|89|39|173|301
-intern-blog-post|7/25/2019|92|15|59|166
-beyond-open-data|8/19/2019|113|7|116|236
-building-technical-with-team-members|9/26/2019|64|16|68|148
-our-duty-design-for-accessibility|10/23/2019|115|27|98|240
-product-champion|11/15/2019|79|15|150|244
-moving-to-database|12/3/2019|84|18|747|849
-tool-agnostic|2/7/2020|128|16|1362|1506
-remote-design-studio|3/20/2020|163|38|387|588
-training-update|4/16/2020|84|32|113|229
-adding-a-product|4/30/2020|54|14|222|290
-intern-experience|5/14/2020|98|30|280|408
-shaping|6/17/2020|130|14|205|349
-intern-onrr-dot-gov|7/17/2020|128|21|393|542
-card-sort|8/26/2020|434|132|777|1343
-implementing-mdx|9/16/2020|270|41|588|899
-intern-onboarding|10/28/2020|238|87|289|614
-QA|12/4/2020|170|31|123|324
-treetest|12/18/2020|371|38|367|776
-trends-design-studio|2/17/2021|363|50|154|567
-6-lessons|3/19/2021|580|183|306|1069
-stakeholders|5/19/2021|26|261|156|443
-contacts|8/12/2021|231|46|195|472
-homepage-graphic|8/12/2021|242|109|282|633
-accessibility|9/3/2021|1048|360|948|2356
-cross-training|10/4/2021|221|48|124|393
-agile-methodology|10/22/2021|251|150|223|624
-transition-to-management|11/18/2021|147|76|295|518
-breaking-down-silos-by-cross-training|12/2/2021|292|100|211|603
-508-study|1/20/2022|635|99|301|1035
-implementing-agile-tools|2/10/2022|258|46|104|408
-beyond-auto|3/29/2022|655|258|585|1498
-troubleshooting|4/20/2022|239|104|53|396
+homepage-revamp|12/6/2018|N/A|N/A|447|447
+homepage-revamp-part-two|12/20/2018|N/A|N/A|1041|1041
+usability-testing-training|2/7/2019|189|17|387|593
+becoming-a-product-manager|3/14/2019|260|96|660|1016
+content-design-blog-authors|3/27/2019|70|34|96|200
+county-choropleth-prototype|4/18/2019|102|11|163|276
+journey-mapping|5/3/2019|228|83|2059|2370
+making-tough-content-choices|5/16/2019|182|42|294|518
+open-data-useful|6/27/2019|89|39|205|333
+intern-blog-post|7/25/2019|92|15|78|185
+beyond-open-data|8/19/2019|113|7|140|260
+building-technical-with-team-members|9/26/2019|64|16|96|176
+our-duty-design-for-accessibility|10/23/2019|115|27|114|256
+product-champion|11/15/2019|79|15|171|265
+moving-to-database|12/3/2019|84|18|778|880
+tool-agnostic|2/7/2020|128|16|1476|1620
+remote-design-studio|3/20/2020|163|38|408|609
+training-update|4/16/2020|84|32|127|243
+adding-a-product|4/30/2020|54|14|257|325
+intern-experience|5/14/2020|98|30|353|481
+shaping|6/17/2020|130|14|262|406
+intern-onrr-dot-gov|7/17/2020|128|21|424|573
+card-sort|8/26/2020|434|132|837|1403
+implementing-mdx|9/16/2020|270|41|675|986
+intern-onboarding|10/28/2020|238|87|386|711
+QA|12/4/2020|170|31|143|344
+treetest|12/18/2020|371|38|438|847
+trends-design-studio|2/17/2021|363|50|183|596
+6-lessons|3/19/2021|580|183|321|1084
+stakeholders|5/19/2021|26|261|195|482
+contacts|8/12/2021|231|46|286|563
+homepage-graphic|8/12/2021|242|109|374|725
+accessibility|9/3/2021|1048|360|1064|2472
+cross-training|10/4/2021|221|48|162|431
+agile-methodology|10/22/2021|251|150|254|655
+transition-to-management|11/18/2021|147|76|329|552
+breaking-down-silos-by-cross-training|12/2/2021|292|100|264|656
+508-study|1/20/2022|635|99|446|1180
+implementing-agile-tools|2/10/2022|258|46|175|479
+beyond-auto|3/29/2022|655|258|1181|2094
+troubleshooting|4/20/2022|239|104|285|628
+CX|6/21/2022|1267|880|65|2212
+agile|7/13/2022|864|193|0|1057
+passing-baton|7/22/2022|1007|3|0|1010
 
 # Referrers
 Where people are coming from (February 2019 - May 2022).
