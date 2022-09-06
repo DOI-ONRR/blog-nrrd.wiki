@@ -1,7 +1,7 @@
 Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views.
 
 # Pageviews
-How often each post has been viewed over time from February 2019 - August 2022.
+How often each post has been viewed over time.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogPageviews.PNG)
 
@@ -54,7 +54,7 @@ passing-baton|7/22/2022|1007|223|8|1238
 metrics|8/19/2022|1136|101|0|1237
 
 # Referrers
-Where people are coming from February 2019 - July 2022.
+Where people are coming from..
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.png)
 
 **Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
