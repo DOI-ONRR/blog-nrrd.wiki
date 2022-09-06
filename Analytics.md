@@ -54,7 +54,7 @@ passing-baton|7/22/2022|1007|223|8|1238
 metrics|8/19/2022|1136|101|0|1237
 
 # Referrers
-Where people are coming from..
+Where people are coming from.
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.png)
 
 **Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
