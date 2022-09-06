@@ -3,7 +3,7 @@ Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missi
 # Pageviews
 How often each post has been viewed over time from February 2019 - July 2022.
 
-![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogPageviews.png)
+![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogPageviews.PNG)
 
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
