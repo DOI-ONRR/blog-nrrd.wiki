@@ -57,50 +57,50 @@ metrics|8/19/2022|1136|101|0|1237
 Where people are coming from.
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.PNG)
 
-**Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-12/6/2018|homepage-revamp|43|38| |1|20| |2|13|4|13
-12/20/2018|homepage-revamp-part-two|178|374|11|7|3|1|6|18|5|71
-2/7/2019|usability-testing-training|170|104|26|1| | |4| | |6
-3/14/2019|becoming-a-product-manager|379|146|58|6|2|5|3| |4|3
-3/27/2019|content-design-blog-authors|17|23|48|19| | | | | | 
-4/18/2019|county-choropleth-prototype|87|29|4|3|1| |3| |2| 
-5/3/2019|journey-mapping|335|497|37|3| |70|7| |3|7
-5/16/2019|making-tough-content-choices|195|20|24| |2|20|1| |4|5
-6/27/2019|open-data-useful|126|14|11|32| |4|1| |1|1
-7/25/2019|intern-blog-post|87|11|2|1| | |1| |4|1
-8/19/2019|beyond-open-data|108|20| |29| | |2| |2|1
-9/26/2019|building-technical-with-team-members|62|4|5|1| | | | |3| 
-10/23/2019|our-duty-design-for-accessibility|107|18|9|1|2| | | |4| 
-11/15/2019|product-champion|84|43|4|2|1| | | |1|1
-12/3/2019|moving-to-database|193|199|60|4| | | | |2|12
-2/7/2020|tool-agnostic|142|684|3|3|2| |2| |1|4
-3/20/2020|remote-design-studio|176|55|26|1| | |2| |13|2
-4/16/2020|training-update|101|11|6|1| | |2| | | 
-4/30/2020|adding-a-product|53|17|3| |3| |1| | | 
-5/14/2020|intern-experience|91|74|37| | | |1| | |1
-6/17/2020|shaping|112|31|13|4|1|6|1| | |2
-7/17/2020|intern-onrr-dot-gov|90|71|29|9| | |3| |1|6
-8/26/2020|card-sort|362|135|28|3| | |3| |3|1
-9/16/2020|implementing-mdx|139|286|5|2|2| |1| | | 
-10/28/2020|intern-onboarding|120|52|34|1| | |1| |1|2
-12/4/2020|QA|82|13|1|3|2| |1| | |2
-12/18/2020|treetest|181|89|6|3|1| |8| | |3
-2/17/2021|trends-design-studio|172|22|13|1| | |5| |1| 
-3/19/2021|6-lessons|305|37|46|4|2| |12| | | 
-5/19/2021|stakeholders|103|21|10|1| | |4| | |3
-8/12/2021|contacts|149|6|11|5| |7| | | |1
-8/12/2021|homepage-graphic|119|12|15|3| |88|1| |4|13
-9/3/2021|accessibility|579|77|74|69| |9|19| |4|91
-10/4/2021|cross-training|106|29|5| |1| |3| | |3
-10/22/2021|agile-methodology|123|22|12|1| | |1| | |43
-11/18/2021|transition-to-management|170|15|12|1| | |1| | |2
-12/2/2021|breaking-down-silos-by-cross-training|193|35|15|4| |2|1| | |2
-1/20/2022|508-study|267|145|2|3| |11|13| |2|48
-2/10/2022|implementing-agile-tools|129|13|16| | | |3| | |10
-3/29/2022|beyond-auto|493|114|16|4| |3|413| | |24
-4/20/2022|troubleshooting|97|32|5|2| |69|5| |5|4
-6/21/2022|CX|626|63|83|113| |70|6| | |26
-7/13/2022|agile|365|50|5|63| |56|11| | |23
-7/22/2022|passing-baton|428|32|39|22| |3|5| | |5
-8/19/2022|metrics|409|29|30|9| |14|16| | |23
+**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+homepage-revamp|43|38| |1|20| |2|13|4|13
+homepage-revamp-part-two|178|374|11|7|3|1|6|18|5|71
+usability-testing-training|170|104|26|1| | |4| | |6
+becoming-a-product-manager|379|146|58|6|2|5|3| |4|3
+content-design-blog-authors|17|23|48|19| | | | | | 
+county-choropleth-prototype|87|29|4|3|1| |3| |2| 
+journey-mapping|335|497|37|3| |70|7| |3|7
+making-tough-content-choices|195|20|24| |2|20|1| |4|5
+open-data-useful|126|14|11|32| |4|1| |1|1
+intern-blog-post|87|11|2|1| | |1| |4|1
+beyond-open-data|108|20| |29| | |2| |2|1
+building-technical-with-team-members|62|4|5|1| | | | |3| 
+our-duty-design-for-accessibility|107|18|9|1|2| | | |4| 
+product-champion|84|43|4|2|1| | | |1|1
+moving-to-database|193|199|60|4| | | | |2|12
+tool-agnostic|142|684|3|3|2| |2| |1|4
+remote-design-studio|176|55|26|1| | |2| |13|2
+training-update|101|11|6|1| | |2| | | 
+adding-a-product|53|17|3| |3| |1| | | 
+intern-experience|91|74|37| | | |1| | |1
+shaping|112|31|13|4|1|6|1| | |2
+intern-onrr-dot-gov|90|71|29|9| | |3| |1|6
+card-sort|362|135|28|3| | |3| |3|1
+implementing-mdx|139|286|5|2|2| |1| | | 
+intern-onboarding|120|52|34|1| | |1| |1|2
+QA|82|13|1|3|2| |1| | |2
+treetest|181|89|6|3|1| |8| | |3
+trends-design-studio|172|22|13|1| | |5| |1| 
+6-lessons|305|37|46|4|2| |12| | | 
+stakeholders|103|21|10|1| | |4| | |3
+contacts|149|6|11|5| |7| | | |1
+homepage-graphic|119|12|15|3| |88|1| |4|13
+accessibility|579|77|74|69| |9|19| |4|91
+cross-training|106|29|5| |1| |3| | |3
+agile-methodology|123|22|12|1| | |1| | |43
+transition-to-management|170|15|12|1| | |1| | |2
+breaking-down-silos-by-cross-training|193|35|15|4| |2|1| | |2
+508-study|267|145|2|3| |11|13| |2|48
+implementing-agile-tools|129|13|16| | | |3| | |10
+beyond-auto|493|114|16|4| |3|413| | |24
+troubleshooting|97|32|5|2| |69|5| |5|4
+CX|626|63|83|113| |70|6| | |26
+agile|365|50|5|63| |56|11| | |23
+passing-baton|428|32|39|22| |3|5| | |5
+metrics|409|29|30|9| |14|16| | |23
