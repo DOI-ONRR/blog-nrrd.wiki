@@ -62,46 +62,47 @@ Where people are coming from.
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 homepage-revamp|43|38| |1|20| |2|13|4|13
 homepage-revamp-part-two|178|374|11|7|3|1|6|18|5|71
-usability-testing-training|170|104|26|1| | |4| | |6
-becoming-a-product-manager|379|146|58|6|2|5|3| |4|3
+usability-testing-training|170|107|26|1| | |4| | |6
+becoming-a-product-manager|379|149|58|6|2|5|3| |4|3
 content-design-blog-authors|17|23|48|19| | | | | | 
-county-choropleth-prototype|87|29|4|3|1| |3| |2| 
-journey-mapping|335|497|37|3| |70|7| |3|7
-making-tough-content-choices|195|20|24| |2|20|1| |4|5
+county-choropleth-prototype|88|32|4|3|1| |3| |2| 
+journey-mapping|339|524|37|3| |70|7| |3|7
+making-tough-content-choices|196|20|24| |2|20|1| |4|5
 open-data-useful|126|14|11|32| |4|1| |1|1
 intern-blog-post|87|11|2|1| | |1| |4|1
-beyond-open-data|108|20| |29| | |2| |2|1
+beyond-open-data|110|21| |29| | |2| |2|1
 building-technical-with-team-members|62|4|5|1| | | | |3| 
 our-duty-design-for-accessibility|107|18|9|1|2| | | |4| 
 product-champion|84|43|4|2|1| | | |1|1
 moving-to-database|193|199|60|4| | | | |2|12
-tool-agnostic|142|684|3|3|2| |2| |1|4
-remote-design-studio|176|55|26|1| | |2| |13|2
-training-update|101|11|6|1| | |2| | | 
+tool-agnostic|142|696|3|3|2| |2| |1|4
+remote-design-studio|178|57|26|1| | |2| |13|5
+training-update|101|12|6|1| | |2| | | 
 adding-a-product|53|17|3| |3| |1| | | 
-intern-experience|91|74|37| | | |1| | |1
-shaping|112|31|13|4|1|6|1| | |2
+intern-experience|91|77|37| | | |1| | |1
+shaping|115|31|13|4|1|7|1| | |2
 intern-onrr-dot-gov|90|71|29|9| | |3| |1|6
-card-sort|362|135|28|3| | |3| |3|1
-implementing-mdx|139|286|5|2|2| |1| | | 
-intern-onboarding|120|52|34|1| | |1| |1|2
-QA|82|13|1|3|2| |1| | |2
-treetest|181|89|6|3|1| |8| | |3
+card-sort|364|135|28|3| | |3| |3|1
+implementing-mdx|140|311|5|2|2| |1| | | 
+intern-onboarding|120|52|34|2| | |1| |1|2
+QA|82|14|1|3|2| |1| | |2
+treetest|181|105|6|3|1| |8| | |4
 trends-design-studio|172|22|13|1| | |5| |1| 
-6-lessons|305|37|46|4|2| |12| | | 
+6-lessons|305|43|46|4|2| |12| | | 
 stakeholders|103|21|10|1| | |4| | |3
-contacts|149|6|11|5| |7| | | |1
-homepage-graphic|119|12|15|3| |88|1| |4|13
-accessibility|579|77|74|69| |9|19| |4|91
+contacts|149|6|11|5| |7|1| | | 
+homepage-graphic|119|12|15|3| |95|1| |4|13
+accessibility|589|80|84|69| |9|22| |4|91
 cross-training|106|29|5| |1| |3| | |3
-agile-methodology|123|22|12|1| | |1| | |43
-transition-to-management|170|15|12|1| | |1| | |2
-breaking-down-silos-by-cross-training|193|35|15|4| |2|1| | |2
-508-study|267|145|2|3| |11|13| |2|48
-implementing-agile-tools|129|13|16| | | |3| | |10
-beyond-auto|493|114|16|4| |3|413| | |24
-troubleshooting|97|32|5|2| |69|5| |5|4
-CX|626|63|83|113| |70|6| | |26
-agile|365|50|5|63| |56|11| | |23
-passing-baton|428|32|39|22| |3|5| | |5
-metrics|409|29|30|9| |14|16| | |23
+agile-methodology|125|25|12|1| | |1| | |43
+transition-to-management|170|15|13|1| | |1| | |2
+breaking-down-silos-by-cross-training|194|35|15|4| |2|1| | |2
+508-study|281|148|2|3| |11|13| |2|48
+implementing-agile-tools|129|14|16| | | |4| | |10
+beyond-auto|502|144|16|4| |3|507| | |27
+troubleshooting|97|35|5|2| |69|5| |5|4
+CX|648|66|87|114| |73|8| | |27
+agile|376|65|5|65| |62|17| | |23
+passing-baton|437|37|39|22| |4|6| | |5
+metrics|490|40|40|9| |39|18| | |26
+kaitlyn|142|18|15|3| |2|9| | |1
