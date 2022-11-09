@@ -58,51 +58,51 @@ kaitlyn|9/22/2022|366|120|6|492
 Where people are coming from.
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.PNG)
 
-**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**18F**|**Digital.gov**|**Other Fed**|**Gatsby**|**GitHub**|**Other**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-homepage-revamp|44|39| |1|20| |2|13|4|13
-homepage-revamp-part-two|181|374|11|8|3|2|6|18|5|71
-usability-testing-training|170|109|26|1| | |4| | |6
-becoming-a-product-manager|379|149|58|6|2|5|3| |4|3
-content-design-blog-authors|17|23|48|19| | | | | | 
-county-choropleth-prototype|88|32|4|3|1| |3| |2| 
-journey-mapping|340|551|37|3| |70|7| |3|7
-making-tough-content-choices|196|20|24| |2|20|1| |4|5
-open-data-useful|126|16|11|32| |4|1| |1|1
-intern-blog-post|87|11|2|1| | |1| |4|1
-beyond-open-data|110|22| |29| | |4| |4|2
-building-technical-with-team-members|62|4|5|1| | | | |3| 
-our-duty-design-for-accessibility|108|18|9|1|2| | | |4| 
-product-champion|84|45|4|2|1| | | |1|1
-moving-to-database|193|201|60|4| | | | |2|12
-tool-agnostic|142|702|3|3|2| |2| |1|4
-remote-design-studio|178|57|26|1| | |2| |13|5
-training-update|101|13|6|1| | |2| | | 
-adding-a-product|53|18|3| |3| |1| | | 
-intern-experience|91|79|37| | | |1| | |1
-shaping|115|31|13|4|1|7|1| | |2
-intern-onrr-dot-gov|90|73|29|9| | |3| |1|6
-card-sort|364|135|28|3| | |3| |3|1
-implementing-mdx|141|337|5|2|2| |1| | | 
-intern-onboarding|120|54|34|2| | |1| |1|2
-QA|82|14|1|3|2| |1| | |2
-treetest|181|113|6|3|1| |8| | |5
-trends-design-studio|172|22|13|1| | |5| |1| 
-6-lessons|306|47|46|4|2| |12| | | 
-stakeholders|103|28|10|1| | |4| | |3
-contacts|149|6|11|5| |7|1| | | 
-homepage-graphic|119|12|15|3| |103|1| |4|13
-accessibility|593|83|86|69| |10|24| |4|92
-cross-training|106|30|5| |1| |3| | |3
-agile-methodology|125|25|12|1| | |1| | |44
-transition-to-management|170|15|13|1| | |1| | |2
-breaking-down-silos-by-cross-training|195|41|15|4| |2|1| | |2
-508-study|283|152|2|3| |11|15| |2|48
-implementing-agile-tools|130|14|16| | | |4| | |10
-beyond-auto|508|184|16|4| |3|578| | |27
-troubleshooting|97|36|5|2| |70|5| |5|4
-CX|655|76|89|114| |74|8| | |27
-agile|385|69|5|66| |65|17| | |23
-passing-baton|439|39|39|22| |4|6| | |5
-metrics|527|51|42|9| |50|19| | |29
-kaitlyn|154|20|29|4| |2|10| | |5
+**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+homepage-revamp|44|39| |1| |22|30
+homepage-revamp-part-two|181|374|11|8|2|9|94
+usability-testing-training|170|109|26|1| |4|6
+becoming-a-product-manager|379|149|58|6|5|5|7
+content-design-blog-authors|17|23|48|19| | | 
+county-choropleth-prototype|88|32|4|3| |4|2
+journey-mapping|340|551|37|3|70|7|10
+making-tough-content-choices|196|20|24| |20|3|9
+open-data-useful|126|16|11|32|4|1|2
+intern-blog-post|87|11|2|1| |1|5
+beyond-open-data|110|22| |29| |4|6
+building-technical-with-team-members|62|4|5|1| | |3
+our-duty-design-for-accessibility|108|18|9|1| |2|4
+product-champion|84|45|4|2| |1|2
+moving-to-database|193|201|60|4| | |14
+tool-agnostic|142|702|3|3| |4|5
+remote-design-studio|178|57|26|1| |2|18
+training-update|101|13|6|1| |2| 
+adding-a-product|53|18|3| | |4| 
+intern-experience|91|79|37| | |1|1
+shaping|115|31|13|4|7|2|2
+intern-onrr-dot-gov|90|73|29|9| |3|7
+card-sort|364|135|28|3| |3|4
+implementing-mdx|141|337|5|2| |3| 
+intern-onboarding|120|54|34|2| |1|3
+QA|82|14|1|3| |3|2
+treetest|181|113|6|3| |9|5
+trends-design-studio|172|22|13|1| |5|1
+6-lessons|306|47|46|4| |14| 
+stakeholders|103|28|10|1| |4|3
+contacts|149|6|11|5|7|1| 
+homepage-graphic|119|12|15|3|103|1|17
+accessibility|593|83|86|69|10|24|96
+cross-training|106|30|5| | |4|3
+agile-methodology|125|25|12|1| |1|44
+transition-to-management|170|15|13|1| |1|2
+breaking-down-silos-by-cross-training|195|41|15|4|2|1|2
+508-study|283|152|2|3|11|15|50
+implementing-agile-tools|130|14|16| | |4|10
+beyond-auto|508|184|16|4|3|578|27
+troubleshooting|97|36|5|2|70|5|9
+CX|655|76|89|114|74|8|27
+agile|385|69|5|66|65|17|23
+passing-baton|439|39|39|22|4|6|5
+metrics|527|51|42|9|50|19|29
+kaitlyn|154|20|29|4|2|10|5
