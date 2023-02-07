@@ -58,6 +58,7 @@ onrr-user-personas|1/25/2023|388|0|0|388
 
 # Referrers
 Where people are coming from.
+
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.PNG)
 
 **Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
