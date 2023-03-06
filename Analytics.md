@@ -62,53 +62,54 @@ Where people are coming from.
 
 ![Sessions by landing page and referrer type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.PNG)
 
-**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-homepage-revamp|45|39| |1| |22|30
-homepage-revamp-part-two|181|374|11|8|2|9|94
-usability-testing-training|170|116|26|1| |4|6
-becoming-a-product-manager|388|153|58|6|5|5|7
-content-design-blog-authors|17|23|48|19| | | 
-county-choropleth-prototype|88|36|4|3| |4|2
-journey-mapping|351|622|37|3|70|7|10
-making-tough-content-choices|197|21|24| |20|3|9
-open-data-useful|129|16|11|32|4|1|2
-intern-blog-post|89|11|2|1| |1|5
-beyond-open-data|110|22| |29| |4|6
-building-technical-with-team-members|62|4|5|1| | |3
-our-duty-design-for-accessibility|108|18|9|1| |3|4
-product-champion|86|47|4|2| |1|2
-moving-to-database|196|207|60|4| | |15
-tool-agnostic|152|722|3|3| |4|5
-remote-design-studio|182|57|26|1| |2|19
-training-update|101|13|6|1| |2| 
-adding-a-product|54|18|4| | |4| 
-intern-experience|91|79|37| | |1|1
-shaping|121|34|13|4|7|2|3
-intern-onrr-dot-gov|92|77|29|9| |3|9
-card-sort|373|138|28|3| |3|4
-implementing-mdx|144|379|5|2| |3| 
-intern-onboarding|120|58|35|2| |3|3
-QA|82|16|1|3| |3|2
-treetest|182|127|6|3| |9|5
-trends-design-studio|174|33|13|1| |5|1
-6-lessons|306|60|46|4| |14| 
-stakeholders|104|30|10|1| |4|3
-contacts|149|6|12|5|7|1| 
-homepage-graphic|119|13|15|3|120|1|17
-accessibility|616|89|87|69|10|24|96
-cross-training|106|32|5| | |4|3
-agile-methodology|125|32|12|1| |1|45
-transition-to-management|171|17|16|1| |1|2
-breaking-down-silos-by-cross-training|195|49|15|4|2|1|3
-508-study|292|160|3|3|13|15|52
-implementing-agile-tools|131|20|16| | |4|12
-beyond-auto|546|347|16|4|3|789|35
-troubleshooting|98|43|5|2|71|5|9
-CX|673|93|95|114|80|9|27
-agile|403|89|6|66|70|17|27
-passing-baton|442|50|40|22|4|6|5
-metrics|559|82|42|9|84|23|36
-kaitlyn|165|28|29|4|2|10|5
-four-part-hybrid-testing|269|33|7|6|111|14|14
-onrr-user-types|149|8|6|1|3|8|6
+**Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+12/6/2018|homepage-revamp|47|39| |1| |23|29
+12/20/2018|homepage-revamp-part-two|181|374|11|8|2|13|90
+2/7/2019|usability-testing-training|171|118|26|1| |4|6
+3/14/2019|becoming-a-product-manager|388|155|58|6|5|5|7
+3/27/2019|content-design-blog-authors|17|23|48|19| | | 
+4/18/2019|county-choropleth-prototype|88|38|4|3| |6| 
+5/3/2019|journey-mapping|351|647|37|3|70|7|11
+5/16/2019|making-tough-content-choices|198|21|24| |20|7|5
+6/27/2019|open-data-useful|129|16|11|32|4|1|2
+7/25/2019|intern-blog-post|89|11|2|1| |5|1
+8/19/2019|beyond-open-data|111|22| |29| |8|2
+9/26/2019|building-technical-with-team-members|62|4|5|1| | |3
+10/23/2019|our-duty-design-for-accessibility|108|18|9|1| |7|1
+11/15/2019|product-champion|86|47|4|2| |2|1
+12/3/2019|moving-to-database|197|208|60|4| |2|13
+2/7/2020|tool-agnostic|155|731|3|3| |5|4
+3/20/2020|remote-design-studio|182|58|26|1| |6|15
+4/16/2020|training-update|101|13|6|1| |2| 
+4/30/2020|adding-a-product|55|18|4| | |4| 
+5/14/2020|intern-experience|92|80|37| | |1|1
+6/17/2020|shaping|121|36|13|4|7|2|3
+7/17/2020|intern-onrr-dot-gov|94|79|29|9| |4|8
+8/26/2020|card-sort|379|139|28|3| |4|3
+9/16/2020|implementing-mdx|146|384|5|2| |3| 
+10/28/2020|intern-onboarding|120|60|35|2| |4|2
+12/4/2020|QA|82|16|1|3| |3|2
+12/18/2020|treetest|185|131|6|3| |9|5
+2/17/2021|trends-design-studio|176|33|13|1| |6| 
+3/19/2021|6-lessons|306|63|46|4| |14| 
+5/19/2021|stakeholders|104|32|10|1| |4|3
+8/12/2021|contacts|150|9|12|5|7|1| 
+8/12/2021|homepage-graphic|122|13|15|3|120|5|14
+9/3/2021|accessibility|618|90|87|69|10|29|92
+10/4/2021|cross-training|107|32|5| | |4|3
+10/22/2021|agile-methodology|125|34|12|1| |1|45
+11/18/2021|transition-to-management|171|17|16|1| |1|2
+12/2/2021|breaking-down-silos-by-cross-training|198|51|15|4|2|1|3
+1/20/2022|508-study|294|164|3|3|13|17|50
+2/10/2022|implementing-agile-tools|131|21|16| | |5|12
+3/29/2022|beyond-auto|569|407|16|4|3|888|35
+4/20/2022|troubleshooting|99|47|5|2|71|10|4
+6/21/2022|CX|673|101|96|114|81|9|29
+7/13/2022|agile|411|90|6|66|71|17|29
+7/22/2022|passing-baton|444|55|40|22|4|6|5
+8/19/2022|metrics|562|84|42|9|96|24|36
+9/22/2022|kaitlyn|165|28|29|4|2|10|5
+11/21/2022|four-part-hybrid-testing|298|40|7|6|130|14|17
+1/25/2023|onrr-user-types|189|15|7|1|11|11|9
+2/22/2023|uswds|263|19|21|1|3|8|11
