@@ -1,4 +1,4 @@
-Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views
+Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missing the initial views.
 
 # Pageviews
 How often each post has been viewed over time.
