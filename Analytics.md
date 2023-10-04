@@ -71,8 +71,6 @@ Where people are coming from.
 
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-**Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 12/6/2018|homepage-revamp|67|41| |1| |22|29
 12/20/2018|homepage-revamp-part-two|183|374|11|8|2|10|90
 2/7/2019|usability-testing-training|172|126|26|1| |4|6
