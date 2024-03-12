@@ -1,4 +1,22 @@
-# DAP templates
+# DAP - GA4 Reports for the [blog](https://blog-nrrd.doi.gov/).
+
+* Navigate to the "Explore" section of Google Analytics.
+* Make sure you are in the "ONRR: Open Data, Design, & Development" property
+* Within this property, you will see a shared Exploration titled "Blog Monthly Analytics"
+* Click on this "Blog Monthly Analytics" Exploration to view the monthly analytics. 
+* Be sure to update the date range to the correct month.
+
+## DAP - GA4 Exploration details
+
+Below is a table showing the details of the analytics we pull every month. Each metric is within a separate tab of the Exploration.
+
+**Metric**|**Rows**|**Columns**|**Values**|**Filters**
+:-----:|:-----:|:-----:|:-----:|:-----:
+Views|Hostname| |Views|Hostname contains blog-nrrd.doi.gov
+Most Viewed Pages|Page Location| |Event Count|Hostname contains blog-nrrd.doi.gov
+Referring Pages|Page Referrer & Landing page + query string| |Event Count|Hostname contains blog-nrrd.doi.gov
+
+## DAP - GA360 templates
 If you have a DAP account, you can use these links to import our blog reports. Select DOI Agency Profile when prompted for a profile during the import process.
 
 Report: https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q
