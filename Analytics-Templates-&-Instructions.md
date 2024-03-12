@@ -25,7 +25,7 @@ Report: https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihymp
 # Instructions for updating the analytics page
 
 ## Pageviews
-Data is in the Blog Usage tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g).
+**This step is only for GA360:** Data is in the Blog Usage tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g).
 
 Chart is updated in the Pageviews and Formatted Pageviews worksheets in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/Blog/Blog%20Analytics/Blog_Analytics.xlsx?d=w480d1a94ead747bf984164d5d1c1a981&csf=1&web=1&e=BGxfom).
 
@@ -36,7 +36,7 @@ Take a screenshot of the chart and save the file as BlogPageviews.png and upload
 Then copy and past the numbers into the Formatted Pageviews tab.  You will need to copy the 1st week and weeks 2-4 numbers for any posts newer than 4 weeks and the entire after 1st 4 weeks column.  Then copy the whole table into a [markdown table maker](https://jakebathman.github.io/Markdown-Table-Generator/) and then copy the code from that over the old markdown table.
 
 ## Referrers
-Data is in the Referrers tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g). Add Landing Page as a secondary dimension.
+**This step is only for GA360:** Data is in the Referrers tab in the [blog report](https://analytics.google.com/analytics/web/template?uid=BJa63TM_SGGihympzm8w2Q). Apply the [NRRD Blog Users Segment](https://analytics.google.com/analytics/web/template?uid=-Q32ho7FSF-PJ_wHzo5G9g). Add Landing Page as a secondary dimension.
 
 Chart is updated in the Referrers, Referrers Pivot and Referrers Chart worksheets in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/Blog/Blog%20Analytics/Blog_Analytics.xlsx?d=w480d1a94ead747bf984164d5d1c1a981&csf=1&web=1&e=BGxfom).
 
