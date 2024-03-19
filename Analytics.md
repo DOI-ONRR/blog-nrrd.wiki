@@ -70,6 +70,8 @@ onrr-content-audit|2/20/2024|504|33|0|537
 # Referrers
 Where people are coming from.
 
+![Referrers by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.PNG)
+
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 12/6/2018|homepage-revamp|69|44| |1| |23|30
