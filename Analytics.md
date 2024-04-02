@@ -3,8 +3,8 @@ Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missi
 ## Monthly Report
 **Month**|**Report**|
 :-----:|:-----:|
-Mar 2024|[March 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024_03.pdf)
-Feb 2024|[February 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024_02.pdf)
+Mar 2024|[March 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-03.pdf)
+Feb 2024|[February 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-02.pdf)
 
 # Pageviews
 How often each post has been viewed over time.
