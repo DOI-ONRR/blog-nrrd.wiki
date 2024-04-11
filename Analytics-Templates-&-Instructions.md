@@ -6,7 +6,7 @@
 * Click on this "Blog Monthly Analytics" Exploration to view the monthly analytics. 
 * Be sure to update the date range to the correct month.
 
-## DAP - GA4 Exploration details
+## DAP - GA4 exploration details
 
 Below is a table showing the details of the analytics we pull every month. Each metric is within a separate tab of the Exploration.
 
