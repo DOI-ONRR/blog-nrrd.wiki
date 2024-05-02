@@ -3,6 +3,7 @@ Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missi
 # Monthly Report
 **Month**|**Report**|
 :-----:|:-----:|
+Apr 2024|[April 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-04.pdf)
 Mar 2024|[March 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-03.pdf)
 Feb 2024|[February 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-02.pdf)
 
@@ -13,13 +14,13 @@ How often each post has been viewed over time.
 
 **Post**|**Date**|**1st week**|**Weeks 2-4**|**After 1st 4 weeks**|**Total Pageviews**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-homepage-revamp|12/6/2018|N/A|N/A|1026|1026
+homepage-revamp|12/6/2018|N/A|N/A|1053|1053
 homepage-revamp-part-two|12/20/2018|N/A|N/A|1166|1166
 usability-testing-training|2/7/2019|189|17|542|748
-becoming-a-product-manager|3/14/2019|260|96|833|1189
+becoming-a-product-manager|3/14/2019|260|96|868|1224
 content-design-blog-authors|3/27/2019|70|34|170|274
-county-choropleth-prototype|4/18/2019|102|11|240|353
-journey-mapping|5/3/2019|228|83|3592|3903
+county-choropleth-prototype|4/18/2019|102|11|250|363
+journey-mapping|5/3/2019|228|83|3725|4036
 making-tough-content-choices|5/16/2019|182|42|452|676
 open-data-useful|6/27/2019|89|39|280|408
 intern-blog-post|7/25/2019|92|15|139|246
@@ -28,50 +29,52 @@ building-technical-with-team-members|9/26/2019|64|16|160|240
 our-duty-design-for-accessibility|10/23/2019|115|27|175|317
 product-champion|11/15/2019|79|15|274|368
 moving-to-database|12/3/2019|84|18|984|1086
-tool-agnostic|2/7/2020|128|16|1849|1993
+tool-agnostic|2/7/2020|128|16|1907|2051
 remote-design-studio|3/20/2020|163|38|616|817
 training-update|4/16/2020|84|32|202|318
-adding-a-product|4/30/2020|54|14|806|874
-intern-experience|5/14/2020|98|30|831|959
+adding-a-product|4/30/2020|54|14|809|877
+intern-experience|5/14/2020|98|30|898|1026
 shaping|6/17/2020|130|14|486|630
-intern-onrr-dot-gov|7/17/2020|128|21|977|1126
-card-sort|8/26/2020|434|132|1561|2127
-implementing-mdx|9/16/2020|270|41|1230|1541
-intern-onboarding|10/28/2020|238|87|575|900
-QA|12/4/2020|170|31|224|425
-treetest|12/18/2020|371|38|927|1336
+intern-onrr-dot-gov|7/17/2020|128|21|993|1142
+card-sort|8/26/2020|434|132|1584|2150
+implementing-mdx|9/16/2020|270|41|1270|1581
+intern-onboarding|10/28/2020|238|87|579|904
+QA|12/4/2020|170|31|228|429
+treetest|12/18/2020|371|38|957|1366
 trends-design-studio|2/17/2021|363|50|537|950
 6-lessons|3/19/2021|580|183|521|1284
 stakeholders|5/19/2021|26|261|394|681
-contacts|8/12/2021|231|46|522|799
+contacts|8/12/2021|231|46|527|804
 homepage-graphic|8/12/2021|242|109|891|1242
-accessibility|9/3/2021|1048|360|2172|3580
-cross-training|10/4/2021|221|48|311|580
+accessibility|9/3/2021|1048|360|2200|3608
+cross-training|10/4/2021|221|48|314|583
 agile-methodology|10/22/2021|251|150|401|802
-transition-to-management|11/18/2021|147|76|440|663
-breaking-down-silos-by-cross-training|12/2/2021|292|100|488|880
-508-study|1/20/2022|635|99|1218|1952
-implementing-agile-tools|2/10/2022|258|46|379|683
-beyond-auto|3/29/2022|655|258|7826|8739
+transition-to-management|11/18/2021|147|76|443|666
+breaking-down-silos-by-cross-training|12/2/2021|292|100|501|893
+508-study|1/20/2022|635|99|1257|1991
+implementing-agile-tools|2/10/2022|258|46|386|690
+beyond-auto|3/29/2022|655|258|8483|9396
 troubleshooting|4/20/2022|239|104|631|974
-CX|6/21/2022|1267|880|1020|3167
-agile|7/13/2022|864|429|892|2185
+CX|6/21/2022|1267|880|1081|3228
+agile|7/13/2022|864|429|905|2198
 passing-baton|7/22/2022|1007|223|289|1519
-metrics|8/19/2022|1136|343|1163|2642
-kaitlyn|9/22/2022|366|120|254|740
-four-part-hybrid-testing|11/21/2022|492|367|943|1802
-onrr-user-types|1/25/2023|388|169|674|1231
-uswds|2/22/2023|739|294|782|1815
-plain-language|3/16/2023|1349|568|856|2773
-modernize-government-website|3/30/2023|1739|899|2415|5053
-search-engine|5/26/2023|630|343|638|1611
-intern-pricing-tables|6/23/2023|31|21|156|208
-choosing-onrr|7/28/2023|70|84|119|273
-trusted-tester|8/21/2023|98|96|2189|2383
-content-audit|9/21/2023|118|33|2277|2428
-federal-team|11/27/2023|94|782|587|1463
-metrics-and-policy|1/24/2024|878|441|812|2131
-onrr-content-audit|2/20/2024|504|439|131|1074
+metrics|8/19/2022|1136|343|1229|2708
+kaitlyn|9/22/2022|366|120|259|745
+four-part-hybrid-testing|11/21/2022|492|367|1001|1860
+onrr-user-types|1/25/2023|388|169|721|1278
+uswds|2/22/2023|739|294|817|1850
+plain-language|3/16/2023|1349|568|874|2791
+modernize-government-website|3/30/2023|1739|899|2719|5357
+search-engine|5/26/2023|630|343|704|1677
+intern-pricing-tables|6/23/2023|31|21|165|217
+choosing-onrr|7/28/2023|70|84|146|300
+trusted-tester|8/21/2023|98|96|2531|2725
+content-audit|9/21/2023|118|33|2356|2507
+federal-team|11/27/2023|94|782|628|1504
+metrics-and-policy|1/24/2024|878|441|971|2290
+onrr-content-audit|2/20/2024|504|439|281|1224
+user-research-consent|4/3/2024|1481|842|0|2323
+ga4-transition|4/22/2024|2295|170|0|2465
 
 # Referrers
 Where people are coming from.
