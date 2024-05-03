@@ -12,9 +12,9 @@ Below is a table showing the details of the analytics we pull every month. Each 
 
 **Metric**|**Rows**|**Columns**|**Values**|**Filters**
 :-----:|:-----:|:-----:|:-----:|:-----:
-Views|Hostname| |Views|Hostname contains blog-nrrd.doi.gov
-Most Viewed Pages|Page Location| |Event Count|Hostname contains blog-nrrd.doi.gov
-Referring Pages|Page Referrer & Landing page + query string| |Event Count|Hostname contains blog-nrrd.doi.gov
+Views|Hostname| |Views, Sessions, Users|Hostname contains blog-nrrd.doi.gov
+Most Viewed Pages|Page Location| |Views|Hostname contains blog-nrrd.doi.gov
+Referring Pages|Page Referrer & Landing page + query string| |Sessions|Hostname contains blog-nrrd.doi.gov
 
 ## DAP - UA templates
 If you have a DAP account, you can use these links to import our blog reports. Select DOI Agency Profile when prompted for a profile during the import process.
