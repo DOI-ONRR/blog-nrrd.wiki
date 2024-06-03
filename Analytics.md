@@ -84,64 +84,64 @@ Where people are coming from.
 
 **Date**|**Landing Page**|**Direct**|**Search Engine**|**Social**|**Email**|**Digital.gov**|**Other Fed**|**Other**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-12/6/2018|homepage-revamp|197|17|16|3|132|3|16
-12/20/2018|homepage-revamp-part-two|69|44| |1| |23|32
-2/7/2019|usability-testing-training|414|672|26| |9|46|14
-3/14/2019|becoming-a-product-manager|400|187|58|6|5|8|7
-3/27/2019|content-design-blog-authors|21|27|48|19| |3| 
-4/18/2019|county-choropleth-prototype|93|47|4|3| |4| 
-5/3/2019|journey-mapping|83|38|9| |1|2| 
-5/16/2019|making-tough-content-choices|195|47|30|4|2|14|5
-6/27/2019|open-data-useful|293|53|7|2|29|12|20
-7/25/2019|intern-blog-post|165|478|5|2| |3| 
-8/19/2019|beyond-open-data|115|22| |29| |4|2
+12/6/2018|homepage-revamp|69|44| |1| |23|32
+12/20/2018|homepage-revamp-part-two|184|374|11|8|2|11|90
+2/7/2019|usability-testing-training|206|129|26|1| |4|6
+3/14/2019|becoming-a-product-manager|403|193|58|6|5|9|7
+3/27/2019|content-design-blog-authors|21|28|48|19| |3| 
+4/18/2019|county-choropleth-prototype|93|48|4|3| |4| 
+5/3/2019|journey-mapping|385|1065|38|3|70|18|15
+5/16/2019|making-tough-content-choices|216|27|24| |20|6|7
+6/27/2019|open-data-useful|131|16|11|32|4|1|2
+7/25/2019|intern-blog-post|91|12|2|1| |1|1
+8/19/2019|beyond-open-data|115|23| |29| |4|2
 9/26/2019|building-technical-with-team-members|66|7|5|1| | |3
-10/23/2019|our-duty-design-for-accessibility|131|16|11|32|4|1|2
-11/15/2019|product-champion|876|89|19|7|96|16|72
-12/3/2019|moving-to-database|1211|466|31|16|245|89|111
-2/7/2020|tool-agnostic|115|41|10|1| |4|3
-3/20/2020|remote-design-studio|88|24|1|3| |3|2
-4/16/2020|training-update|161|807|3|3| |4|5
-4/30/2020|adding-a-product|75|28|4| | |23| 
-5/14/2020|intern-experience|91|12|2|1| |1|1
-6/17/2020|shaping|329|90|10|28|153|23|32
-7/17/2020|intern-onrr-dot-gov|121|95|35|2| |4|2
-8/26/2020|card-sort|495|180|28|3|3|18|10
-9/16/2020|implementing-mdx|138|41|16| |1|11|12
-10/28/2020|intern-onboarding|103|129|37| | |2|3
-12/4/2020|qa|89|52|4|2| |1|1
-12/18/2020|treetest|177|25|16|1| |1|2
-2/17/2021|trends-design-studio|229|192|6|3| |9|10
-3/19/2021|6-lessons|317|89|47|4| |15| 
-5/19/2021|stakeholders|148|47|13|4|8|3|3
-8/12/2021|contacts|212|15|12|5|7|1|4
-8/12/2021|homepage-graphic|106|10| | |30| |3
-9/3/2021|accessibility|734|124|87|78|14|30|90
+10/23/2019|our-duty-design-for-accessibility|109|21|9|1| |5|1
+11/15/2019|product-champion|89|52|4|2| |1|1
+12/3/2019|moving-to-database|227|226|57|4| | |19
+2/7/2020|tool-agnostic|163|807|3|3| |4|5
+3/20/2020|remote-design-studio|186|82|26|1| |8|16
+4/16/2020|training-update|155|13|6|1| |2| 
+4/30/2020|adding-a-product|75|28|4| | |24| 
+5/14/2020|intern-experience|104|130|37| | |3|3
+6/17/2020|shaping|148|47|13|4|8|3|3
+7/17/2020|intern-onrr-dot-gov|138|108|29|9|1|8|9
+8/26/2020|card-sort|507|180|28|3|3|19|10
+9/16/2020|implementing-mdx|167|486|5|2| |3| 
+10/28/2020|intern-onboarding|121|95|35|2| |4|2
+12/4/2020|qa|88|24|1|3| |3|2
+12/18/2020|treetest|232|193|6|3| |9|10
+2/17/2021|trends-design-studio|186|38|13|1| |6| 
+3/19/2021|6-lessons|323|90|47|4| |15| 
+5/19/2021|stakeholders|115|42|10|1| |4|3
+8/12/2021|contacts|212|16|12|5|7|1|4
+8/12/2021|homepage-graphic|197|17|16|3|132|3|16
+9/3/2021|accessibility|735|126|87|78|14|30|90
 10/4/2021|cross-training|116|51|5| | |4|3
 10/22/2021|agile-methodology|128|51|12|1| |1|45
-11/18/2021|transition-to-management|155|13|6|1| |2| 
-12/2/2021|breaking-down-silos-by-cross-training|211|100|15|4|2|1|3
+11/18/2021|transition-to-management|177|25|16|1| |1|2
+12/2/2021|breaking-down-silos-by-cross-training|211|101|15|4|2|1|3
 1/20/2022|508-study|360|211|3|3|14|16|50
-2/10/2022|implementing-agile-tools|184|374|11|8|2|11|90
-3/29/2022|beyond-auto|883|1081|24|4|3|2240|131
-4/20/2022|troubleshooting|185|38|13|1| |6| 
-6/21/2022|CX|727|210|99|114|87|43|34
-7/13/2022|agile|546|115|6|67|85|23|37
-7/22/2022|passing-baton|109|21|9|1| |5|1
-8/19/2022|metrics|216|27|24| |20|6|7
-9/22/2022|kaitlyn|380|1048|38|3|70|18|15
-11/21/2022|four-part-hybrid-testing|362|76|7|6|173|15|26
-1/25/2023|onrr-user-types|654|67| |1|200|17|35
-2/22/2023|uswds|206|129|26|1| |4|6
-3/16/2023|plain-language|449|75|40|22|4|6|5
-3/30/2023|modernize-government-website|1455|115|55|9|96|62|71
-5/26/2023|search-engine|186|82|26|1| |8|16
-6/23/2023|intern-pricing-tables|138|107|29|9|1|8|9
-7/28/2023|choosing-onrr|30|22|14| | |15|1
-8/21/2023|trusted-tester|111|82|5|2|72|6|4
-9/21/2023|content-audit|760|109|22|5|9|14|45
-11/27/2023|federal-team|485|47|20|3|29|29|9
-1/24/2024|metrics-and-policy|617|161|42|11|235|27|44
-2/20/2024|onrr-content-audit|227|226|57|4| | |19
-4/3/2024|user-research-consent|29|8| | |11| |4
-4/22/2024|ga4-transition|443|167|70|2|57|20|17
+2/10/2022|implementing-agile-tools|139|44|16| |1|11|12
+3/29/2022|beyond-auto|966|1142|25|5|3|2325|133
+4/20/2022|troubleshooting|111|84|5|2|72|6|4
+6/21/2022|CX|734|217|99|114|87|45|34
+7/13/2022|agile|546|116|6|67|85|23|37
+7/22/2022|passing-baton|450|77|40|22|4|6|5
+8/19/2022|metrics|621|170|42|11|241|28|44
+9/22/2022|kaitlyn|195|47|30|4|2|14|5
+11/21/2022|four-part-hybrid-testing|363|77|7|6|173|15|26
+1/25/2023|onrr-user-types|299|55|7|2|43|12|20
+2/22/2023|uswds|444|169|70|2|59|20|17
+3/16/2023|plain-language|877|90|19|7|96|16|72
+3/30/2023|modernize-government-website|1236|498|31|16|256|90|113
+5/26/2023|search-engine|336|97|10|28|153|24|32
+6/23/2023|intern-pricing-tables|84|39|9| |1|2| 
+7/28/2023|choosing-onrr|34|23|15| | |15|1
+8/21/2023|trusted-tester|448|726|26| |9|46|18
+9/21/2023|content-audit|802|109|22|5|9|14|45
+11/27/2023|federal-team|498|49|20|3|30|29|9
+1/24/2024|metrics-and-policy|1498|118|55|9|97|62|71
+2/20/2024|onrr-content-audit|681|68| |1|207|17|35
+4/3/2024|user-research-consent|77|28| | |21| |4
+4/22/2024|ga4-transition|324|37|1| |76|1|11
