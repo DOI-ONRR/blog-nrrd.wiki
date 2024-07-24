@@ -10,10 +10,10 @@ The purpose of our innovation design blog is to share our user-centered design a
 
 ## Workflow
 ### Authors
-- The entire Information and Data Management team is welcome to submit ideas for blog posts and author them, with support from other team members and final review from Maroya Faied, product manager at the Office of Natural Resources Revenue. 
+- The entire Information and Data Management team is welcome to submit ideas for blog posts and author them, with support from other team members and final review by the product manager at the Office of Natural Resources Revenue. 
 ### Steps
 #### Step 1: New document
-Start your blog in a shared document in the [shared folder](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Blog&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FBlog) so that you can co-work with teammates. We currently use Microsoft Teams. Ask a teammate for access if you don’t already have it. 
+Start your blog in a shared document in the [shared folder](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Blog&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FBlog) so that you can collaboratively work with teammates. We currently use Microsoft Teams. Ask a teammate for access if you don’t already have it. 
 
 #### Step 2: Review the [NRRD content guide]( https://github.com/ONRR/nrrd/wiki/Content-style-guide).
 This will help you with guidance on punctuation, capitalization, and vocabulary, among other things as you are writing. 
