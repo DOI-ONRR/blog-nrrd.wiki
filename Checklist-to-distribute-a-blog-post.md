@@ -1,4 +1,4 @@
-After publishing a blog post, it is important for the author(s) and team members to distribute the new blog post to different communication mediums. You can use the following optional checklist items to guide the distribution.
+After publishing a blog post, it is important for the author(s) and team members to distribute the new blog post to different communication mediums. You can use checklist to guide the distribution, but all checklist items are optional.
 # Blog post distribution checklist
 - [ ] **Email [digital.gov listervs](https://digital.gov/communities/) or other listervs with short introduction and blog post link.** Consider posting to the following digital.gov listservs:
 *  User Experience
