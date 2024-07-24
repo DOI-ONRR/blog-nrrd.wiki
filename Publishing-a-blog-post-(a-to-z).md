@@ -19,7 +19,7 @@ The blog is published on the domain https://blog-nrrd.doi.gov, and we manage the
 To help track the work that goes into writing and publishing a blog, use the "Outreach" label for all Github issues related to blog posts.
 
 ### Authors
-- The entire Information and Data Management team is welcome to submit ideas for blog posts and author them, with support from other team members and final review from Maroya Faied, product manager at the Office of Natural Resources Revenue. When creating the initial blog post issue in Github, use the label "Blog ideas."
+- The entire Information and Data Management team is welcome to submit ideas for blog posts and author them, with support from other team members and final review by the product manager at the Office of Natural Resources Revenue. When creating the initial blog post issue in Github, use the label "Blog ideas."
 
 ### Steps
 
