@@ -157,7 +157,9 @@ You, or the team, will need to add your properly formatted profile photo to this
 The blog software uses the `id` to map to the list of authors in the front matter, and it automatically pulls the other fields into the blog post template.
 
 ##### About the excerpt
-Keep your excerpt short but informative. It should be no longer than a paragraph. The excerpt is displayed with the blog title and date on the homepage.
+* The excerpt is displayed with the blog title and date on the homepage.
+* The excerpt should be short, informative, and consider different types of readers.
+* The excerpt should be no longer than a paragraph.
 
 ***
 
