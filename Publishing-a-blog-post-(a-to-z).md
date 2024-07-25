@@ -213,6 +213,7 @@ After publishing a blog post, it is important for the author(s) and team members
 *  ONRR accounts, which require communications specialist approval and posting
 - [ ] **Explore and reach out to blog digests to reach a larger audience in public and private sector.**
 - [ ] **Email contacts who have expressed interest in a particular blog subject.** 
+
 Relevant contacts may include:
 *  People who have given feedback on previous blog posts about a topic.
 *  People who have requested help from our team related to digital experience, content strategy, product development, etc.
