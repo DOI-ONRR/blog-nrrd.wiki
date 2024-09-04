@@ -3,6 +3,7 @@ Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missi
 # Monthly Report
 **Month**|**Report**|
 :-----:|:-----:|
+Aug 2024|[August 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-08.pdf)
 Jul 2024|[July 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-07.pdf)
 Jun 2024|[June 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-06.pdf)
 May 2024|[May 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-05.pdf)
