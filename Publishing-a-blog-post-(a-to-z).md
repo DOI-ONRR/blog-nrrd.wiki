@@ -6,7 +6,6 @@ The purpose of our innovation design blog is to share our user-centered design a
 - nurture and support the adoption of our process, or elements of our process, in other federal agencies
 - create another outreach vehicle for [Natural Resources Revenue Data](https://revenuedata.doi.gov/) (NRRD)
 - introduce a tool for Information and Data Management team collaboration and sharing
-- continue telling the story of the NRRD site, [started on 18F's blog](https://18f.gsa.gov/tags/useiti/) in 2014
 
 ## Development environment
 
