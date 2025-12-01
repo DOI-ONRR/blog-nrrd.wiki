@@ -27,7 +27,7 @@ Mar 2024|[March 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-res
 Feb 2024|[February 2024 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/Blog_2024-02.pdf)
 
 # Pageviews
-How often each post has been viewed over time.
+How often each post has been viewed over time. Updated quarterly.
 
 ![Pageviews by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogPageviews.PNG)
 
@@ -101,7 +101,7 @@ plain-language-accessibility|10/7/2024|510|145|594|1249
 Publishing-Federal-Sales-Data|11/19/2024|0|27|520|547
 
 # Referrers
-Where people are coming from.
+Where people are coming from. Updated quarterly.
 
 ![Referrers by post on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/BlogReferrers.PNG)
 
