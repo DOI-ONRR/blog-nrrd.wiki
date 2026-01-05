@@ -3,6 +3,7 @@ Note: Tracking wasn't turned on until 2/7/2019, so the first two posts are missi
 # Monthly Report
 **Month**|**Report**|
 :-----:|:-----:|
+Dec 2025|[December 2025 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY26/Blog_2025_12.pdf)
 Nov 2025|[November 2025 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY26/Blog_2025_11.pdf)
 Oct 2025|[October 2025 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY26/Blog_2025_10.pdf)
 **Fiscal Year 2025**|[FY 2025 Report](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/Blog_2025_FY.pdf)
